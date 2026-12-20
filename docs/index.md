@@ -10,9 +10,9 @@ hide:
 
 # Aliakbar Nafar
 
-<p class="tagline">Machine Learning Engineer II at BetterHelp &middot; Philadelphia, PA<br>PhD in Computer Science, Michigan State University (defended October 2026)</p>
+<p class="tagline">Machine Learning Engineer II at BetterHelp &middot; Philadelphia, PA<br>PhD in Computer Science, Michigan State University</p>
 
-I build LLM agents and evaluation systems at BetterHelp (Teladoc Health). I defended my PhD at Michigan State University in October 2026, on modeling uncertainty with large language models, as a member of the [HLR Lab](https://hlr.github.io/). NAACL 2025 Outstanding Paper Award.
+I build LLM agents and evaluation systems at BetterHelp (Teladoc Health). I completed my PhD at Michigan State University in December 2026, on modeling uncertainty with large language models, as a member of the [HLR Lab](https://hlr.github.io/). NAACL 2025 Outstanding Paper Award.
 
 [:material-email: Email](mailto:&#110;&#97;&#102;&#97;&#114;&#97;&#108;&#105;&#64;&#109;&#115;&#117;&#46;&#101;&#100;&#117;){ .md-button .md-button--primary }
 [:fontawesome-brands-github: GitHub](https://github.com/DariusNafar){ .md-button }
@@ -43,7 +43,7 @@ I build LLM agents and evaluation systems at BetterHelp (Teladoc Health). I defe
 
     [:octicons-arrow-right-24: Paper](https://aclanthology.org/2026.emnlp-main.1835/) &nbsp; [:octicons-arrow-right-24: Code](https://github.com/BetterHelp/llm-stigma-reasoning)
 
--   :material-school-outline:{ .lg .middle } **PhD defended, October 2026**
+-   :material-school-outline:{ .lg .middle } **PhD in Computer Science, December 2026**
 
     ---
 

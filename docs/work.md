@@ -75,10 +75,10 @@ Jul 2018 – Sep 2018
 
 ### Ph.D. in Computer Science @ Michigan State University
 
-Jan 2021 – Oct 2026
+Jan 2021 – Dec 2026
 { .when }
 
-- Dissertation: "Modeling Uncertainty with Large Language Models". Defended October 2026.
+- Dissertation: "Modeling Uncertainty with Large Language Models".
 - Advisor: Parisa Kordjamshidi, [HLR Lab](https://hlr.github.io/).
 
 </div>
